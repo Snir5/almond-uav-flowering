@@ -15,7 +15,7 @@ authors:
   - family-names: Paz-Kagan
     given-names: Tarin
     affiliation: "Ben-Gurion University of the Negev"
-repository-code: "<REPO_URL>"
+repository-code: "https://github.com/Snir5/almond-uav-flowering"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-21"

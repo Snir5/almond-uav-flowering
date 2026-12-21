@@ -1,5 +1,8 @@
 # Publishing this folder as a GitHub repository
 
+Status: published on 2026-12-21 at https://github.com/Snir5/almond-uav-flowering (Release v1.0.0 holds the weights;
+the repository URL is filled in). The steps below are kept as a record and for a re-publication elsewhere.
+
 The folder is ready to be a repository on its own. It is not a git repository yet. Replace `<GITHUB_USER>` and
 `<REPO_NAME>` below (for example `almond-uav-flowering`).
 

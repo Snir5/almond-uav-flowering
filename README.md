@@ -9,7 +9,7 @@ All statistics of the paper that are computed from the tree table can be reprodu
 Steps that start from imagery, mosaics or field records need inputs that are not distributed (see
 [Data availability](#data-availability)); their scripts are included so the full workflow can be rerun with those inputs.
 
-Repository: <REPO_URL>
+Repository: https://github.com/Snir5/almond-uav-flowering
 
 ## Repository layout
 
@@ -114,11 +114,11 @@ one output channel, epoch 17 (best validation Dice 0.894), weights only.
 | `best_model.pth` | 55,113,619 bytes (55.1 MB) | `be8c0168b95af61aaac115635ec7b53b66b75f162c6a00f2697b40ab9a79a7d6` |
 
 The file is larger than GitHub's 50 MB recommendation, so it is not tracked in git. Download it from the v1.0.0 Release
-(<REPO_URL>/releases) and place it at `models/best_model.pth` (or point `MODEL_PATH` to it), then check it:
+(https://github.com/Snir5/almond-uav-flowering/releases) and place it at `models/best_model.pth` (or point `MODEL_PATH` to it), then check it:
 
 ```bash
 mkdir -p models
-curl -L -o models/best_model.pth <REPO_URL>/releases/download/v1.0.0/best_model.pth
+curl -L -o models/best_model.pth https://github.com/Snir5/almond-uav-flowering/releases/download/v1.0.0/best_model.pth
 shasum -a 256 models/best_model.pth   # Linux: sha256sum
 ```
 
@@ -164,4 +164,4 @@ Code: MIT License (`LICENSE`). Derived data in `data/`: Creative Commons Attribu
 
 Tahasa, S., Dubinin, M. (V.), Ravid, G., Paz-Kagan, T. An Integrated UAV and Deep Learning Framework for
 Individual-Tree Segmentation and Multiseason Bloom Phenotyping in Almond Orchards. Computers and Electronics in
-Agriculture (submitted). Code and data: <REPO_URL>. Machine-readable citation: `CITATION.cff`.
+Agriculture (submitted). Code and data: https://github.com/Snir5/almond-uav-flowering. Machine-readable citation: `CITATION.cff`.
