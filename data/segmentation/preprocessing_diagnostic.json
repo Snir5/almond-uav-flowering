@@ -1,0 +1,630 @@
+{
+  "per_image": [
+    {
+      "name": "DSC09262_JPG.rf.3b519ece2c76a69a86fc562569ac8b56.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.4844,
+      "raw": {
+        "predicted_fraction": 0.4902,
+        "dice": 0.9135
+      },
+      "white_balance": {
+        "predicted_fraction": 0.4873,
+        "dice": 0.9134
+      },
+      "gamma": {
+        "predicted_fraction": 0.4901,
+        "dice": 0.9133
+      },
+      "clahe": {
+        "predicted_fraction": 0.4929,
+        "dice": 0.914
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.4835,
+        "dice": 0.9151
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.4825,
+        "dice": 0.9125
+      }
+    },
+    {
+      "name": "DSC04232_JPG.rf.e2eb1313170c55ea8c0fa764502ca40f.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.434,
+      "raw": {
+        "predicted_fraction": 0.5175,
+        "dice": 0.8775
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5193,
+        "dice": 0.8761
+      },
+      "gamma": {
+        "predicted_fraction": 0.5204,
+        "dice": 0.8766
+      },
+      "clahe": {
+        "predicted_fraction": 0.5173,
+        "dice": 0.8729
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5184,
+        "dice": 0.8783
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5223,
+        "dice": 0.8743
+      }
+    },
+    {
+      "name": "DJI_1980_JPG.rf.0d3d5300760cb72a6eeeaec9b374c403.jpg",
+      "camera": "DJI",
+      "gt_fraction": 0.2335,
+      "raw": {
+        "predicted_fraction": 0.2527,
+        "dice": 0.9122
+      },
+      "white_balance": {
+        "predicted_fraction": 0.2598,
+        "dice": 0.9046
+      },
+      "gamma": {
+        "predicted_fraction": 0.2547,
+        "dice": 0.9114
+      },
+      "clahe": {
+        "predicted_fraction": 0.2511,
+        "dice": 0.9136
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.259,
+        "dice": 0.9069
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.2599,
+        "dice": 0.9096
+      }
+    },
+    {
+      "name": "IMG_0760_JPG.rf.e76c83b319f6cb8d74f6e5d2b38b264d.jpg",
+      "camera": "IMG",
+      "gt_fraction": 0.499,
+      "raw": {
+        "predicted_fraction": 0.5494,
+        "dice": 0.9081
+      },
+      "white_balance": {
+        "predicted_fraction": 0.54,
+        "dice": 0.9114
+      },
+      "gamma": {
+        "predicted_fraction": 0.5394,
+        "dice": 0.9126
+      },
+      "clahe": {
+        "predicted_fraction": 0.5338,
+        "dice": 0.9123
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5245,
+        "dice": 0.9207
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5325,
+        "dice": 0.9159
+      }
+    },
+    {
+      "name": "IMG_0387_JPG.rf.c6fb740be1d08b538b6f1ba3b5df786c.jpg",
+      "camera": "IMG",
+      "gt_fraction": 0.6525,
+      "raw": {
+        "predicted_fraction": 0.6936,
+        "dice": 0.8923
+      },
+      "white_balance": {
+        "predicted_fraction": 0.6873,
+        "dice": 0.8947
+      },
+      "gamma": {
+        "predicted_fraction": 0.692,
+        "dice": 0.8933
+      },
+      "clahe": {
+        "predicted_fraction": 0.6931,
+        "dice": 0.8937
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.6896,
+        "dice": 0.8962
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.7095,
+        "dice": 0.8968
+      }
+    },
+    {
+      "name": "DJI_20240508132919_0009_W_JPG.rf.48a0d5e7496d3ac292fffefbb2be2d3e.jpg",
+      "camera": "DJI",
+      "gt_fraction": 0.4937,
+      "raw": {
+        "predicted_fraction": 0.55,
+        "dice": 0.9299
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5539,
+        "dice": 0.9225
+      },
+      "gamma": {
+        "predicted_fraction": 0.5506,
+        "dice": 0.9297
+      },
+      "clahe": {
+        "predicted_fraction": 0.5555,
+        "dice": 0.928
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5572,
+        "dice": 0.9238
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5543,
+        "dice": 0.9258
+      }
+    },
+    {
+      "name": "DSC03834_JPG.rf.585424df198af12f184a6b8378345295.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.4932,
+      "raw": {
+        "predicted_fraction": 0.5547,
+        "dice": 0.9078
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5516,
+        "dice": 0.9085
+      },
+      "gamma": {
+        "predicted_fraction": 0.558,
+        "dice": 0.9071
+      },
+      "clahe": {
+        "predicted_fraction": 0.5473,
+        "dice": 0.9082
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.542,
+        "dice": 0.9126
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5459,
+        "dice": 0.9106
+      }
+    },
+    {
+      "name": "DSC09512_JPG.rf.3f99aca1353e81237a7794b910356f09.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.3968,
+      "raw": {
+        "predicted_fraction": 0.4382,
+        "dice": 0.8957
+      },
+      "white_balance": {
+        "predicted_fraction": 0.4333,
+        "dice": 0.8957
+      },
+      "gamma": {
+        "predicted_fraction": 0.4387,
+        "dice": 0.8958
+      },
+      "clahe": {
+        "predicted_fraction": 0.4466,
+        "dice": 0.8896
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.4404,
+        "dice": 0.8933
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.4426,
+        "dice": 0.8923
+      }
+    },
+    {
+      "name": "DSC04216_JPG.rf.70726d49c86f7516de5f4dc3b0ca3976.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.4584,
+      "raw": {
+        "predicted_fraction": 0.5284,
+        "dice": 0.8948
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5261,
+        "dice": 0.8956
+      },
+      "gamma": {
+        "predicted_fraction": 0.5297,
+        "dice": 0.8944
+      },
+      "clahe": {
+        "predicted_fraction": 0.5286,
+        "dice": 0.8923
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5281,
+        "dice": 0.8961
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5299,
+        "dice": 0.8958
+      }
+    },
+    {
+      "name": "DJI_20240229150137_0544_W_JPG.rf.0c4ebcb4dd72ec93a7635085746bd23c.jpg",
+      "camera": "DJI",
+      "gt_fraction": 0.3562,
+      "raw": {
+        "predicted_fraction": 0.3585,
+        "dice": 0.9442
+      },
+      "white_balance": {
+        "predicted_fraction": 0.359,
+        "dice": 0.9449
+      },
+      "gamma": {
+        "predicted_fraction": 0.3585,
+        "dice": 0.9442
+      },
+      "clahe": {
+        "predicted_fraction": 0.3554,
+        "dice": 0.9425
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.3565,
+        "dice": 0.9445
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.3552,
+        "dice": 0.9433
+      }
+    },
+    {
+      "name": "DJI_20240229143721_0534_W_JPG.rf.c5ae313d1f9e7e6fcfe9c3bd427bc5a6.jpg",
+      "camera": "DJI",
+      "gt_fraction": 0.4891,
+      "raw": {
+        "predicted_fraction": 0.5346,
+        "dice": 0.9155
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5394,
+        "dice": 0.915
+      },
+      "gamma": {
+        "predicted_fraction": 0.5347,
+        "dice": 0.9154
+      },
+      "clahe": {
+        "predicted_fraction": 0.5333,
+        "dice": 0.9165
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5402,
+        "dice": 0.9144
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5306,
+        "dice": 0.9182
+      }
+    },
+    {
+      "name": "DJI_20231116131046_0564_W_JPG.rf.28c690397fcadfef999e3a5fdcc8fe73.jpg",
+      "camera": "DJI",
+      "gt_fraction": 0.4474,
+      "raw": {
+        "predicted_fraction": 0.5408,
+        "dice": 0.8426
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5458,
+        "dice": 0.8382
+      },
+      "gamma": {
+        "predicted_fraction": 0.5406,
+        "dice": 0.8425
+      },
+      "clahe": {
+        "predicted_fraction": 0.5376,
+        "dice": 0.8457
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5435,
+        "dice": 0.8379
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5441,
+        "dice": 0.8401
+      }
+    },
+    {
+      "name": "IMG_0895_JPG.rf.53ccb1815a537c58aa91c4e93c3a154b.jpg",
+      "camera": "IMG",
+      "gt_fraction": 0.4496,
+      "raw": {
+        "predicted_fraction": 0.5039,
+        "dice": 0.8929
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5052,
+        "dice": 0.8902
+      },
+      "gamma": {
+        "predicted_fraction": 0.5022,
+        "dice": 0.893
+      },
+      "clahe": {
+        "predicted_fraction": 0.4967,
+        "dice": 0.8964
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.507,
+        "dice": 0.8931
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5094,
+        "dice": 0.8921
+      }
+    },
+    {
+      "name": "DJI_20240508130331_0009_W_JPG.rf.4e9f8843233a5919e1b4234942038120.jpg",
+      "camera": "DJI",
+      "gt_fraction": 0.6133,
+      "raw": {
+        "predicted_fraction": 0.6702,
+        "dice": 0.9435
+      },
+      "white_balance": {
+        "predicted_fraction": 0.6719,
+        "dice": 0.9399
+      },
+      "gamma": {
+        "predicted_fraction": 0.6705,
+        "dice": 0.9433
+      },
+      "clahe": {
+        "predicted_fraction": 0.6749,
+        "dice": 0.9419
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.6764,
+        "dice": 0.9397
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.6742,
+        "dice": 0.9417
+      }
+    },
+    {
+      "name": "DSC04150_JPG.rf.7fec4027f612a16a46fc51c4f839e213.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.5225,
+      "raw": {
+        "predicted_fraction": 0.5587,
+        "dice": 0.9281
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5553,
+        "dice": 0.9297
+      },
+      "gamma": {
+        "predicted_fraction": 0.5599,
+        "dice": 0.928
+      },
+      "clahe": {
+        "predicted_fraction": 0.5545,
+        "dice": 0.9265
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5548,
+        "dice": 0.9294
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5542,
+        "dice": 0.927
+      }
+    },
+    {
+      "name": "DJI_20231116134253_0310_W_JPG.rf.e3434f9b78c787365bb80070abb7c75d.jpg",
+      "camera": "DJI",
+      "gt_fraction": 0.5045,
+      "raw": {
+        "predicted_fraction": 0.5417,
+        "dice": 0.8784
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5502,
+        "dice": 0.8747
+      },
+      "gamma": {
+        "predicted_fraction": 0.5415,
+        "dice": 0.8785
+      },
+      "clahe": {
+        "predicted_fraction": 0.5381,
+        "dice": 0.8791
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.546,
+        "dice": 0.876
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5414,
+        "dice": 0.879
+      }
+    },
+    {
+      "name": "DSC04167_JPG.rf.43a069bb6d34d6a6ac47d7496003802a.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.3533,
+      "raw": {
+        "predicted_fraction": 0.4184,
+        "dice": 0.8669
+      },
+      "white_balance": {
+        "predicted_fraction": 0.4202,
+        "dice": 0.8643
+      },
+      "gamma": {
+        "predicted_fraction": 0.4195,
+        "dice": 0.8667
+      },
+      "clahe": {
+        "predicted_fraction": 0.4241,
+        "dice": 0.8666
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.4274,
+        "dice": 0.8673
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.4238,
+        "dice": 0.8691
+      }
+    },
+    {
+      "name": "DSC03869_JPG.rf.eb81976e162ccdc00af98658d00893e6.jpg",
+      "camera": "DSC",
+      "gt_fraction": 0.4526,
+      "raw": {
+        "predicted_fraction": 0.5051,
+        "dice": 0.8925
+      },
+      "white_balance": {
+        "predicted_fraction": 0.5101,
+        "dice": 0.8893
+      },
+      "gamma": {
+        "predicted_fraction": 0.5049,
+        "dice": 0.8931
+      },
+      "clahe": {
+        "predicted_fraction": 0.5192,
+        "dice": 0.8874
+      },
+      "full_pipeline": {
+        "predicted_fraction": 0.5246,
+        "dice": 0.8838
+      },
+      "production_stochastic": {
+        "predicted_fraction": 0.5201,
+        "dice": 0.8831
+      }
+    }
+  ],
+  "summary": {
+    "raw": {
+      "DSC": {
+        "mean_predicted_fraction": 0.5014,
+        "mean_dice": 0.8971,
+        "n_images": 8
+      },
+      "DJI": {
+        "mean_predicted_fraction": 0.4926,
+        "mean_dice": 0.9095,
+        "n_images": 7
+      },
+      "IMG": {
+        "mean_predicted_fraction": 0.5823,
+        "mean_dice": 0.8978,
+        "n_images": 3
+      }
+    },
+    "white_balance": {
+      "DSC": {
+        "mean_predicted_fraction": 0.5004,
+        "mean_dice": 0.8966,
+        "n_images": 8
+      },
+      "DJI": {
+        "mean_predicted_fraction": 0.4971,
+        "mean_dice": 0.9057,
+        "n_images": 7
+      },
+      "IMG": {
+        "mean_predicted_fraction": 0.5775,
+        "mean_dice": 0.8987,
+        "n_images": 3
+      }
+    },
+    "gamma": {
+      "DSC": {
+        "mean_predicted_fraction": 0.5026,
+        "mean_dice": 0.8969,
+        "n_images": 8
+      },
+      "DJI": {
+        "mean_predicted_fraction": 0.493,
+        "mean_dice": 0.9093,
+        "n_images": 7
+      },
+      "IMG": {
+        "mean_predicted_fraction": 0.5779,
+        "mean_dice": 0.8996,
+        "n_images": 3
+      }
+    },
+    "clahe": {
+      "DSC": {
+        "mean_predicted_fraction": 0.5038,
+        "mean_dice": 0.8947,
+        "n_images": 8
+      },
+      "DJI": {
+        "mean_predicted_fraction": 0.4923,
+        "mean_dice": 0.9096,
+        "n_images": 7
+      },
+      "IMG": {
+        "mean_predicted_fraction": 0.5745,
+        "mean_dice": 0.9008,
+        "n_images": 3
+      }
+    },
+    "full_pipeline": {
+      "DSC": {
+        "mean_predicted_fraction": 0.5024,
+        "mean_dice": 0.897,
+        "n_images": 8
+      },
+      "DJI": {
+        "mean_predicted_fraction": 0.497,
+        "mean_dice": 0.9062,
+        "n_images": 7
+      },
+      "IMG": {
+        "mean_predicted_fraction": 0.5737,
+        "mean_dice": 0.9033,
+        "n_images": 3
+      }
+    },
+    "production_stochastic": {
+      "DSC": {
+        "mean_predicted_fraction": 0.5027,
+        "mean_dice": 0.8956,
+        "n_images": 8
+      },
+      "DJI": {
+        "mean_predicted_fraction": 0.4943,
+        "mean_dice": 0.9083,
+        "n_images": 7
+      },
+      "IMG": {
+        "mean_predicted_fraction": 0.5838,
+        "mean_dice": 0.9016,
+        "n_images": 3
+      }
+    }
+  }
+}

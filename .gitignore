@@ -1,0 +1,25 @@
+# outputs and inputs that are not distributed
+outputs/
+raw/
+data_restricted/
+
+# model weights: distributed as a GitHub Release asset, not in git
+models/*.pth
+*.pth
+*.pt
+*.ckpt
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

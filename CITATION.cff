@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below and this repository."
+title: "An Integrated UAV and Deep Learning Framework for Individual-Tree Segmentation and Multiseason Bloom Phenotyping in Almond Orchards: code, model weights and derived data"
+type: software
+authors:
+  - family-names: Tahasa
+    given-names: Snir
+    affiliation: "Ben-Gurion University of the Negev"
+  - family-names: Dubinin
+    given-names: "Moshe (Vladislav)"
+    affiliation: "Ben-Gurion University of the Negev"
+  - family-names: Ravid
+    given-names: Gilad
+    affiliation: "Ben-Gurion University of the Negev"
+  - family-names: Paz-Kagan
+    given-names: Tarin
+    affiliation: "Ben-Gurion University of the Negev"
+repository-code: "<REPO_URL>"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - UAV
+  - almond
+  - individual-tree segmentation
+  - bloom phenotyping
+  - Enhanced Bloom Index
+preferred-citation:
+  type: article
+  title: "An Integrated UAV and Deep Learning Framework for Individual-Tree Segmentation and Multiseason Bloom Phenotyping in Almond Orchards"
+  authors:
+    - family-names: Tahasa
+      given-names: Snir
+    - family-names: Dubinin
+      given-names: "Moshe (Vladislav)"
+    - family-names: Ravid
+      given-names: Gilad
+    - family-names: Paz-Kagan
+      given-names: Tarin
+  journal: "Computers and Electronics in Agriculture"
+  status: submitted
+  year: 2026

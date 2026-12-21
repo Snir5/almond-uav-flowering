@@ -1,0 +1,175 @@
+{
+ "criteria": {
+  "n_gcp_min": 10,
+  "mean_shift_max_m": 15.0,
+  "max_shift_max_m": 40.0
+ },
+ "seasons": {
+  "2021": {
+   "in_mosaic": {
+    "n_images": 172,
+    "with_gcp_aux": 0,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 172,
+    "in_mosaic_and_in_Output_Work_Final": 171
+   },
+   "all_Output_Work_Final": {
+    "n_images": 723,
+    "with_gcp_aux": 0,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 723
+   },
+   "georef_log": {
+    "log": "2021/georef_log_final.json",
+    "keys": [
+     "success",
+     "failed"
+    ],
+    "success": 557,
+    "failed": 172,
+    "methods": "not recorded in this log",
+    "in_mosaic_in_success": 172,
+    "in_mosaic_in_failed": 0
+   }
+  },
+  "2022": {
+   "in_mosaic": {
+    "n_images": 115,
+    "with_gcp_aux": 115,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 0,
+    "pass_n_gcp>=10": 115,
+    "pass_mean_shift<=15m": 115,
+    "pass_max_shift<=40m": 115,
+    "pass_all_three": 115,
+    "n_gcp_median": 45.0,
+    "n_gcp_p90": 113.60000000000001,
+    "mean_shift_median_m": 6.833795907131632,
+    "mean_shift_p90_m": 10.780910888518294,
+    "max_shift_median_m": 12.179410146521706,
+    "max_shift_p90_m": 19.88152267118747,
+    "in_mosaic_and_in_Output_Work_Final": 115
+   },
+   "all_Output_Work_Final": {
+    "n_images": 746,
+    "with_gcp_aux": 705,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 41,
+    "pass_n_gcp>=10": 689,
+    "pass_mean_shift<=15m": 131,
+    "pass_max_shift<=40m": 160,
+    "pass_all_three": 115,
+    "n_gcp_median": 83.0,
+    "n_gcp_p90": 134.60000000000002,
+    "mean_shift_median_m": 30.29530790919214,
+    "mean_shift_p90_m": 46.95855050165849,
+    "max_shift_median_m": 66.09453792888237,
+    "max_shift_p90_m": 93.33526720147428
+   },
+   "georef_log": {
+    "log": "2022/georef_log_final.json",
+    "keys": [
+     "success",
+     "failed",
+     "methods"
+    ],
+    "success": 746,
+    "failed": 4,
+    "methods_all": {
+     "recovered_from_disk": 554,
+     "direct": 192
+    },
+    "methods_in_mosaic": {
+     "recovered_from_disk": 90,
+     "direct": 25
+    },
+    "in_mosaic_in_success": 115,
+    "in_mosaic_in_failed": 0
+   }
+  },
+  "2023": {
+   "in_mosaic": {
+    "n_images": 386,
+    "with_gcp_aux": 386,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 0,
+    "pass_n_gcp>=10": 312,
+    "pass_mean_shift<=15m": 44,
+    "pass_max_shift<=40m": 100,
+    "pass_all_three": 30,
+    "n_gcp_median": 30.0,
+    "n_gcp_p90": 92.5,
+    "mean_shift_median_m": 32.919446118524064,
+    "mean_shift_p90_m": 59.16525088328643,
+    "max_shift_median_m": 53.44933340189465,
+    "max_shift_p90_m": 89.70204795442717,
+    "in_mosaic_and_in_Output_Work_Final": 386
+   },
+   "all_Output_Work_Final": {
+    "n_images": 386,
+    "with_gcp_aux": 386,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 0,
+    "pass_n_gcp>=10": 312,
+    "pass_mean_shift<=15m": 44,
+    "pass_max_shift<=40m": 100,
+    "pass_all_three": 30,
+    "n_gcp_median": 30.0,
+    "n_gcp_p90": 92.5,
+    "mean_shift_median_m": 32.919446118524064,
+    "mean_shift_p90_m": 59.16525088328643,
+    "max_shift_median_m": 53.44933340189465,
+    "max_shift_p90_m": 89.70204795442717
+   },
+   "georef_log": "no georef_log_final.json for this season"
+  },
+  "2024": {
+   "in_mosaic": {
+    "n_images": 659,
+    "with_gcp_aux": 659,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 0,
+    "pass_n_gcp>=10": 659,
+    "pass_mean_shift<=15m": 659,
+    "pass_max_shift<=40m": 659,
+    "pass_all_three": 659,
+    "n_gcp_median": 33.0,
+    "n_gcp_p90": 90.60000000000014,
+    "mean_shift_median_m": 6.095823741930433,
+    "mean_shift_p90_m": 9.681311202213365,
+    "max_shift_median_m": 10.98136060197793,
+    "max_shift_p90_m": 16.973127478880123,
+    "in_mosaic_and_in_Output_Work_Final": 659
+   },
+   "all_Output_Work_Final": {
+    "n_images": 1240,
+    "with_gcp_aux": 1240,
+    "without_gcp_aux_or_not_in_Output_Work_Final": 0,
+    "pass_n_gcp>=10": 969,
+    "pass_mean_shift<=15m": 919,
+    "pass_max_shift<=40m": 936,
+    "pass_all_three": 659,
+    "n_gcp_median": 31.0,
+    "n_gcp_p90": 84.0,
+    "mean_shift_median_m": 8.039501147564117,
+    "mean_shift_p90_m": 39.03262354465809,
+    "max_shift_median_m": 13.418411242423737,
+    "max_shift_p90_m": 79.50192171377846
+   },
+   "georef_log": {
+    "log": "2024/georef_log_final.json",
+    "keys": [
+     "success",
+     "failed",
+     "methods"
+    ],
+    "success": 1241,
+    "failed": 21,
+    "methods_all": {
+     "direct": 1211,
+     "hist": 30
+    },
+    "methods_in_mosaic": {
+     "direct": 652,
+     "hist": 7
+    },
+    "in_mosaic_in_success": 659,
+    "in_mosaic_in_failed": 0
+   }
+  }
+ },
+ "note": "Per-season registration and mosaic QC behind Table S8. GCP statistics from the .aux.xml of the registered images; mosaic membership from the mosaic-dataset lineage."
+}

@@ -1,0 +1,193 @@
+{
+ "device": "mps",
+ "runs_per_image": 5,
+ "base_seed_set_once": 20261219,
+ "threshold": 0.5,
+ "production_transforms": [
+  "Lambda",
+  "Resize",
+  "Equalize",
+  "CLAHE",
+  "Sharpen",
+  "Normalize",
+  "ToTensorV2"
+ ],
+ "deterministic_transforms": [
+  "Lambda",
+  "Resize",
+  "Normalize",
+  "ToTensorV2"
+ ],
+ "device_noise_floor": {
+  "det_repeat_rawmask_IoU_min": 1.0,
+  "det_repeat_maxabs_prob_max": 0.0,
+  "det_repeat_labels_identical_all": true
+ },
+ "overall": {
+  "n_runs": 400,
+  "n_crown_comparisons": 44330,
+  "mask_IoU_median": 0.9532758750329993,
+  "mask_IoU_p5": 0.9023463801618606,
+  "mask_IoU_min": 0.7157738558429566,
+  "pixel_disagreement_pct_median": 2.1706104278564453,
+  "pixel_disagreement_pct_p95": 5.315008163452142,
+  "pixel_disagreement_pct_max": 7.467460632324219,
+  "abs_count_diff_median": 1.0,
+  "abs_count_diff_p95": 4.0,
+  "abs_count_diff_max": 9,
+  "rel_abs_count_diff_pct_median": 0.8298898071625345,
+  "rel_abs_count_diff_pct_p95": 4.02222222222222,
+  "frac_det_crowns_unmatched": 0.021001579066095195,
+  "abs_dEBI_median": 0.004667400537993416,
+  "abs_dEBI_p95": 0.03709306767331498,
+  "abs_dEBI_max": 0.41480546899257664,
+  "rel_abs_dEBI_median": 0.0012107476632271209,
+  "rel_abs_dEBI_p95": 0.009324444776020898,
+  "det_crown_EBI_median": 3.907127745572277,
+  "runs_with_no_random_op_fired": 57
+ },
+ "per_season": {
+  "2021-03-07": {
+   "n_runs": 100,
+   "n_crown_comparisons": 11870,
+   "mask_IoU_median": 0.9580554324413678,
+   "mask_IoU_p5": 0.853861511063416,
+   "mask_IoU_min": 0.7157738558429566,
+   "pixel_disagreement_pct_median": 2.4228572845458984,
+   "pixel_disagreement_pct_p95": 5.538902282714844,
+   "pixel_disagreement_pct_max": 6.38885498046875,
+   "abs_count_diff_median": 1.0,
+   "abs_count_diff_p95": 4.049999999999997,
+   "abs_count_diff_max": 6,
+   "rel_abs_count_diff_pct_median": 0.6211180124223602,
+   "rel_abs_count_diff_pct_p95": 7.154761904761898,
+   "frac_det_crowns_unmatched": 0.02510530749789385,
+   "abs_dEBI_median": 0.003783672802861071,
+   "abs_dEBI_p95": 0.029865636347739952,
+   "abs_dEBI_max": 0.41480546899257664,
+   "rel_abs_dEBI_median": 0.0009755748933195234,
+   "rel_abs_dEBI_p95": 0.007696089166328623,
+   "det_crown_EBI_median": 3.9060887889688107,
+   "runs_with_no_random_op_fired": 23
+  },
+  "2022-03-02": {
+   "n_runs": 100,
+   "n_crown_comparisons": 13610,
+   "mask_IoU_median": 0.9500249878925143,
+   "mask_IoU_p5": 0.8962484900257113,
+   "mask_IoU_min": 0.8579787426996046,
+   "pixel_disagreement_pct_median": 2.942371368408203,
+   "pixel_disagreement_pct_p95": 6.075787544250487,
+   "pixel_disagreement_pct_max": 7.467460632324219,
+   "abs_count_diff_median": 1.0,
+   "abs_count_diff_p95": 5.0,
+   "abs_count_diff_max": 9,
+   "rel_abs_count_diff_pct_median": 0.8264462809917356,
+   "rel_abs_count_diff_pct_p95": 4.002020202020202,
+   "frac_det_crowns_unmatched": 0.027553269654665688,
+   "abs_dEBI_median": 0.0035657156247346222,
+   "abs_dEBI_p95": 0.026853619856700362,
+   "abs_dEBI_max": 0.17234369867715893,
+   "rel_abs_dEBI_median": 0.001038500912937097,
+   "rel_abs_dEBI_p95": 0.007774629610326182,
+   "det_crown_EBI_median": 3.486277544308287,
+   "runs_with_no_random_op_fired": 10
+  },
+  "2023-03-01": {
+   "n_runs": 100,
+   "n_crown_comparisons": 8220,
+   "mask_IoU_median": 0.9560257793435232,
+   "mask_IoU_p5": 0.9011484754707897,
+   "mask_IoU_min": 0.8752230153834102,
+   "pixel_disagreement_pct_median": 1.4863967895507812,
+   "pixel_disagreement_pct_p95": 4.57160472869873,
+   "pixel_disagreement_pct_max": 6.076145172119141,
+   "abs_count_diff_median": 1.0,
+   "abs_count_diff_p95": 3.049999999999997,
+   "abs_count_diff_max": 5,
+   "rel_abs_count_diff_pct_median": 1.0526315789473684,
+   "rel_abs_count_diff_pct_p95": 8.16326530612245,
+   "frac_det_crowns_unmatched": 0.017518248175182483,
+   "abs_dEBI_median": 0.006095647855770103,
+   "abs_dEBI_p95": 0.04800527750131112,
+   "abs_dEBI_max": 0.32377892174819944,
+   "rel_abs_dEBI_median": 0.0014016894566237375,
+   "rel_abs_dEBI_p95": 0.01106855129076461,
+   "det_crown_EBI_median": 4.362012127427386,
+   "runs_with_no_random_op_fired": 10
+  },
+  "2024-02-29": {
+   "n_runs": 100,
+   "n_crown_comparisons": 10630,
+   "mask_IoU_median": 0.9513794160328843,
+   "mask_IoU_p5": 0.9208318145347283,
+   "mask_IoU_min": 0.9066818006722086,
+   "pixel_disagreement_pct_median": 2.0508766174316406,
+   "pixel_disagreement_pct_p95": 3.772177696228027,
+   "pixel_disagreement_pct_max": 4.680538177490234,
+   "abs_count_diff_median": 1.0,
+   "abs_count_diff_p95": 3.0,
+   "abs_count_diff_max": 4,
+   "rel_abs_count_diff_pct_median": 0.8333333333333334,
+   "rel_abs_count_diff_pct_p95": 2.5974025974025974,
+   "frac_det_crowns_unmatched": 0.01072436500470367,
+   "abs_dEBI_median": 0.0072223100887054414,
+   "abs_dEBI_p95": 0.04410013772415744,
+   "abs_dEBI_max": 0.2094092816816806,
+   "rel_abs_dEBI_median": 0.0017604015777906669,
+   "rel_abs_dEBI_p95": 0.010904585528249282,
+   "det_crown_EBI_median": 4.088789730484606,
+   "runs_with_no_random_op_fired": 14
+  }
+ },
+ "by_random_ops_fired": {
+  "CLAHE": {
+   "n_runs": 59,
+   "mask_IoU_median": 0.9708404387166513,
+   "mask_IoU_min": 0.904038806672747,
+   "abs_count_diff_median": 1.0
+  },
+  "CLAHE+Sharpen": {
+   "n_runs": 48,
+   "mask_IoU_median": 0.9289403908767111,
+   "mask_IoU_min": 0.8579787426996046,
+   "abs_count_diff_median": 1.0
+  },
+  "Equalize": {
+   "n_runs": 67,
+   "mask_IoU_median": 0.9556051690801096,
+   "mask_IoU_min": 0.913768108019461,
+   "abs_count_diff_median": 1.0
+  },
+  "Equalize+CLAHE": {
+   "n_runs": 59,
+   "mask_IoU_median": 0.9550969300094012,
+   "mask_IoU_min": 0.914065190527318,
+   "abs_count_diff_median": 1.0
+  },
+  "Equalize+CLAHE+Sharpen": {
+   "n_runs": 42,
+   "mask_IoU_median": 0.9307856926162315,
+   "mask_IoU_min": 0.8038968550347193,
+   "abs_count_diff_median": 1.5
+  },
+  "Equalize+Sharpen": {
+   "n_runs": 33,
+   "mask_IoU_median": 0.9279586343126053,
+   "mask_IoU_min": 0.7157738558429566,
+   "abs_count_diff_median": 2.0
+  },
+  "Sharpen": {
+   "n_runs": 35,
+   "mask_IoU_median": 0.9303831365356535,
+   "mask_IoU_min": 0.7374806736772533,
+   "abs_count_diff_median": 1.0
+  },
+  "none": {
+   "n_runs": 57,
+   "mask_IoU_median": 1.0,
+   "mask_IoU_min": 1.0,
+   "abs_count_diff_median": 0.0
+  }
+ }
+}

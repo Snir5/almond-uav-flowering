@@ -1,0 +1,29 @@
+name: almond-uav
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - scikit-image=0.26
+  - opencv=4.11
+  - rasterio=1.4
+  - gdal
+  - pyproj
+  - shapely=2
+  - openpyxl
+  - pillow
+  - tqdm
+  - psutil
+  - piexif
+  - pycocotools
+  - pip
+  - pip:
+      - torch==2.7.1
+      - torchvision==0.22.1
+      - segmentation-models-pytorch==0.5.0
+      - timm==1.0.15
+      - albumentations==2.0.8
+      - xattr

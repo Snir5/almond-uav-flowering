@@ -1,0 +1,458 @@
+{
+  "what": "Stage 2 per-image processing time, production code (src/segmentation/predict_pipeline.py, data.py, postprocess.py), images processed one at a time, batch size 1, wall clock (time.perf_counter, MPS synchronised).",
+  "checkpoint": {
+    "file": "best_model.pth",
+    "epoch": 17
+  },
+  "hardware": {
+    "chip": "Apple M3",
+    "ram_GB": 24.0,
+    "macOS": "26.7.3"
+  },
+  "software": {
+    "python": "3.11.13",
+    "torch": "2.7.1",
+    "device": "mps"
+  },
+  "model_load_s_excluded": 0.35,
+  "warmup_excluded": {
+    "file": "_warmup_DSC07752.JPG",
+    "total_s": 6.57
+  },
+  "n_images_timed": 80,
+  "wall_clock_all_timed_images_s": 424.6,
+  "overall": {
+    "read_s": {
+      "n": 80,
+      "mean_s": 0.0861425,
+      "median_s": 0.07985,
+      "sd_s": 0.013444341664239648,
+      "min_s": 0.0718,
+      "max_s": 0.1339,
+      "minutes_per_1000_images_mean": 1.4357083333333334
+    },
+    "preprocess_s": {
+      "n": 80,
+      "mean_s": 0.7079075,
+      "median_s": 0.7423,
+      "sd_s": 0.16706853120876225,
+      "min_s": 0.4172,
+      "max_s": 0.9725,
+      "minutes_per_1000_images_mean": 11.798458333333334
+    },
+    "inference_s": {
+      "n": 80,
+      "mean_s": 0.26976875,
+      "median_s": 0.26775,
+      "sd_s": 0.00532898911614576,
+      "min_s": 0.2645,
+      "max_s": 0.2935,
+      "minutes_per_1000_images_mean": 4.496145833333333
+    },
+    "watershed_filter_s": {
+      "n": 80,
+      "mean_s": 0.269235,
+      "median_s": 0.2798,
+      "sd_s": 0.05629483889377382,
+      "min_s": 0.0181,
+      "max_s": 0.3434,
+      "minutes_per_1000_images_mean": 4.48725
+    },
+    "overlay_jpg_s": {
+      "n": 80,
+      "mean_s": 3.1929775,
+      "median_s": 3.32665,
+      "sd_s": 0.7364016357312054,
+      "min_s": 2.0159,
+      "max_s": 4.1889,
+      "minutes_per_1000_images_mean": 53.21629166666666
+    },
+    "geotiff_s": {
+      "n": 80,
+      "mean_s": 0.698645,
+      "median_s": 0.7558,
+      "sd_s": 0.15373435900682875,
+      "min_s": 0.436,
+      "max_s": 0.8733,
+      "minutes_per_1000_images_mean": 11.644083333333333
+    },
+    "total_s": {
+      "n": 80,
+      "mean_s": 5.29966,
+      "median_s": 5.541650000000001,
+      "sd_s": 1.078630613394548,
+      "min_s": 3.4883,
+      "max_s": 6.8298,
+      "minutes_per_1000_images_mean": 88.32766666666666
+    },
+    "total_excl_overlay_s": {
+      "n": 80,
+      "mean_s": 2.1066775,
+      "median_s": 2.197,
+      "sd_s": 0.3527761803344897,
+      "min_s": 1.4724,
+      "max_s": 2.6512,
+      "minutes_per_1000_images_mean": 35.111291666666666
+    }
+  },
+  "per_season": {
+    "2021-03-07": {
+      "camera": "ILCE-6000",
+      "dimensions_px": [
+        "4000x6000",
+        "6000x4000"
+      ],
+      "stages": {
+        "read_s": {
+          "n": 20,
+          "mean_s": 0.09002,
+          "median_s": 0.0841,
+          "sd_s": 0.01261271705775355,
+          "min_s": 0.0718,
+          "max_s": 0.1201,
+          "minutes_per_1000_images_mean": 1.5003333333333333
+        },
+        "preprocess_s": {
+          "n": 20,
+          "mean_s": 0.90793,
+          "median_s": 0.9047499999999999,
+          "sd_s": 0.02913173527272276,
+          "min_s": 0.8655,
+          "max_s": 0.9725,
+          "minutes_per_1000_images_mean": 15.132166666666668
+        },
+        "inference_s": {
+          "n": 20,
+          "mean_s": 0.275725,
+          "median_s": 0.2734,
+          "sd_s": 0.007202695036545255,
+          "min_s": 0.2673,
+          "max_s": 0.2935,
+          "minutes_per_1000_images_mean": 4.595416666666667
+        },
+        "watershed_filter_s": {
+          "n": 20,
+          "mean_s": 0.27191,
+          "median_s": 0.31255,
+          "sd_s": 0.08807771030534103,
+          "min_s": 0.0181,
+          "max_s": 0.3434,
+          "minutes_per_1000_images_mean": 4.531833333333333
+        },
+        "overlay_jpg_s": {
+          "n": 20,
+          "mean_s": 4.061285,
+          "median_s": 4.0565999999999995,
+          "sd_s": 0.08216509871818102,
+          "min_s": 3.885,
+          "max_s": 4.1889,
+          "minutes_per_1000_images_mean": 67.68808333333332
+        },
+        "geotiff_s": {
+          "n": 20,
+          "mean_s": 0.82684,
+          "median_s": 0.8329500000000001,
+          "sd_s": 0.031020780810696296,
+          "min_s": 0.774,
+          "max_s": 0.8733,
+          "minutes_per_1000_images_mean": 13.780666666666667
+        },
+        "total_s": {
+          "n": 20,
+          "mean_s": 6.5266399999999996,
+          "median_s": 6.5519,
+          "sd_s": 0.16731827659945142,
+          "min_s": 6.1518,
+          "max_s": 6.8298,
+          "minutes_per_1000_images_mean": 108.77733333333332
+        },
+        "total_excl_overlay_s": {
+          "n": 20,
+          "mean_s": 2.465345,
+          "median_s": 2.4821999999999997,
+          "sd_s": 0.10173116003001553,
+          "min_s": 2.2323,
+          "max_s": 2.6512,
+          "minutes_per_1000_images_mean": 41.089083333333335
+        }
+      },
+      "rss_peak_GB_max": 6.076,
+      "mean_instances_per_image": 118.6
+    },
+    "2022-03-02": {
+      "camera": "Canon EOS 6D",
+      "dimensions_px": [
+        "3648x5472",
+        "5472x3648"
+      ],
+      "stages": {
+        "read_s": {
+          "n": 20,
+          "mean_s": 0.100135,
+          "median_s": 0.09659999999999999,
+          "sd_s": 0.012144579687641464,
+          "min_s": 0.0892,
+          "max_s": 0.1339,
+          "minutes_per_1000_images_mean": 1.6689166666666668
+        },
+        "preprocess_s": {
+          "n": 20,
+          "mean_s": 0.73944,
+          "median_s": 0.7453000000000001,
+          "sd_s": 0.01873534234092292,
+          "min_s": 0.6995,
+          "max_s": 0.7613,
+          "minutes_per_1000_images_mean": 12.324
+        },
+        "inference_s": {
+          "n": 20,
+          "mean_s": 0.26846,
+          "median_s": 0.26775,
+          "sd_s": 0.00317563089463296,
+          "min_s": 0.266,
+          "max_s": 0.2809,
+          "minutes_per_1000_images_mean": 4.474333333333333
+        },
+        "watershed_filter_s": {
+          "n": 20,
+          "mean_s": 0.301305,
+          "median_s": 0.30595,
+          "sd_s": 0.022949039080903625,
+          "min_s": 0.2508,
+          "max_s": 0.3367,
+          "minutes_per_1000_images_mean": 5.02175
+        },
+        "overlay_jpg_s": {
+          "n": 20,
+          "mean_s": 3.31322,
+          "median_s": 3.3159,
+          "sd_s": 0.012735759849626898,
+          "min_s": 3.2842,
+          "max_s": 3.3293,
+          "minutes_per_1000_images_mean": 55.22033333333333
+        },
+        "geotiff_s": {
+          "n": 20,
+          "mean_s": 0.81548,
+          "median_s": 0.81175,
+          "sd_s": 0.02085808186165181,
+          "min_s": 0.7817,
+          "max_s": 0.8622,
+          "minutes_per_1000_images_mean": 13.591333333333333
+        },
+        "total_s": {
+          "n": 20,
+          "mean_s": 5.618955,
+          "median_s": 5.6256,
+          "sd_s": 0.046158268632585236,
+          "min_s": 5.5322,
+          "max_s": 5.7122,
+          "minutes_per_1000_images_mean": 93.64925
+        },
+        "total_excl_overlay_s": {
+          "n": 20,
+          "mean_s": 2.30574,
+          "median_s": 2.3106,
+          "sd_s": 0.043189586951632594,
+          "min_s": 2.2302,
+          "max_s": 2.3916,
+          "minutes_per_1000_images_mean": 38.429
+        }
+      },
+      "rss_peak_GB_max": 5.05,
+      "mean_instances_per_image": 135.4
+    },
+    "2023-03-01": {
+      "camera": "EP800",
+      "dimensions_px": [
+        "5472x3648"
+      ],
+      "stages": {
+        "read_s": {
+          "n": 20,
+          "mean_s": 0.078455,
+          "median_s": 0.07855000000000001,
+          "sd_s": 0.0007029823685742876,
+          "min_s": 0.0771,
+          "max_s": 0.0798,
+          "minutes_per_1000_images_mean": 1.3075833333333333
+        },
+        "preprocess_s": {
+          "n": 20,
+          "mean_s": 0.735,
+          "median_s": 0.7347,
+          "sd_s": 0.01827425569079715,
+          "min_s": 0.6889,
+          "max_s": 0.762,
+          "minutes_per_1000_images_mean": 12.25
+        },
+        "inference_s": {
+          "n": 20,
+          "mean_s": 0.26803,
+          "median_s": 0.26765,
+          "sd_s": 0.0020601737279835534,
+          "min_s": 0.2645,
+          "max_s": 0.2744,
+          "minutes_per_1000_images_mean": 4.4671666666666665
+        },
+        "watershed_filter_s": {
+          "n": 20,
+          "mean_s": 0.24179,
+          "median_s": 0.2643,
+          "sd_s": 0.04945228322119691,
+          "min_s": 0.1217,
+          "max_s": 0.287,
+          "minutes_per_1000_images_mean": 4.029833333333333
+        },
+        "overlay_jpg_s": {
+          "n": 20,
+          "mean_s": 3.36112,
+          "median_s": 3.3655999999999997,
+          "sd_s": 0.02530353834212867,
+          "min_s": 3.313,
+          "max_s": 3.3959,
+          "minutes_per_1000_images_mean": 56.01866666666667
+        },
+        "geotiff_s": {
+          "n": 20,
+          "mean_s": 0.701695,
+          "median_s": 0.7052,
+          "sd_s": 0.01925104166696332,
+          "min_s": 0.658,
+          "max_s": 0.7376,
+          "minutes_per_1000_images_mean": 11.694916666666666
+        },
+        "total_s": {
+          "n": 20,
+          "mean_s": 5.46398,
+          "median_s": 5.48565,
+          "sd_s": 0.07352926807168628,
+          "min_s": 5.2837,
+          "max_s": 5.5486,
+          "minutes_per_1000_images_mean": 91.06633333333335
+        },
+        "total_excl_overlay_s": {
+          "n": 20,
+          "mean_s": 2.10284,
+          "median_s": 2.1321000000000003,
+          "sd_s": 0.06517886644901821,
+          "min_s": 1.9513,
+          "max_s": 2.1638,
+          "minutes_per_1000_images_mean": 35.047333333333334
+        }
+      },
+      "rss_peak_GB_max": 5.023,
+      "mean_instances_per_image": 82.95
+    },
+    "2024-02-29": {
+      "camera": "ZH20T",
+      "dimensions_px": [
+        "4056x3040"
+      ],
+      "stages": {
+        "read_s": {
+          "n": 20,
+          "mean_s": 0.07596,
+          "median_s": 0.07415,
+          "sd_s": 0.007155814713261259,
+          "min_s": 0.0723,
+          "max_s": 0.1061,
+          "minutes_per_1000_images_mean": 1.2659999999999998
+        },
+        "preprocess_s": {
+          "n": 20,
+          "mean_s": 0.44926,
+          "median_s": 0.44895,
+          "sd_s": 0.012945692232106438,
+          "min_s": 0.4172,
+          "max_s": 0.4779,
+          "minutes_per_1000_images_mean": 7.487666666666667
+        },
+        "inference_s": {
+          "n": 20,
+          "mean_s": 0.26686,
+          "median_s": 0.2667,
+          "sd_s": 0.0007956460466683313,
+          "min_s": 0.2657,
+          "max_s": 0.2687,
+          "minutes_per_1000_images_mean": 4.447666666666667
+        },
+        "watershed_filter_s": {
+          "n": 20,
+          "mean_s": 0.26193500000000003,
+          "median_s": 0.2659,
+          "sd_s": 0.022535241990689767,
+          "min_s": 0.2058,
+          "max_s": 0.2973,
+          "minutes_per_1000_images_mean": 4.365583333333333
+        },
+        "overlay_jpg_s": {
+          "n": 20,
+          "mean_s": 2.036285,
+          "median_s": 2.0370999999999997,
+          "sd_s": 0.01568107390925027,
+          "min_s": 2.0159,
+          "max_s": 2.092,
+          "minutes_per_1000_images_mean": 33.93808333333333
+        },
+        "geotiff_s": {
+          "n": 20,
+          "mean_s": 0.450565,
+          "median_s": 0.45105,
+          "sd_s": 0.006356287811045225,
+          "min_s": 0.436,
+          "max_s": 0.4631,
+          "minutes_per_1000_images_mean": 7.509416666666667
+        },
+        "total_s": {
+          "n": 20,
+          "mean_s": 3.589065,
+          "median_s": 3.5949999999999998,
+          "sd_s": 0.036740187017831896,
+          "min_s": 3.4883,
+          "max_s": 3.6509,
+          "minutes_per_1000_images_mean": 59.817750000000004
+        },
+        "total_excl_overlay_s": {
+          "n": 20,
+          "mean_s": 1.552785,
+          "median_s": 1.55665,
+          "sd_s": 0.030122351816340123,
+          "min_s": 1.4724,
+          "max_s": 1.6129,
+          "minutes_per_1000_images_mean": 25.87975
+        }
+      },
+      "rss_peak_GB_max": 3.641,
+      "mean_instances_per_image": 106.2
+    }
+  },
+  "peak_memory": {
+    "ru_maxrss_GB_process_lifetime": 6.11,
+    "psutil_rss_peak_GB_max_over_images": 6.076,
+    "mps_driver_allocated_GB_max": 2.315,
+    "note": "macOS ru_maxrss is in bytes. RSS sampled every 10 ms. On Apple Silicon, GPU (MPS) memory is unified memory and is reported separately by torch.mps.driver_allocated_memory()."
+  },
+  "image_dimensions_per_camera": {
+    "ILCE-6000": [
+      "4000x6000",
+      "6000x4000"
+    ],
+    "Canon EOS 6D": [
+      "3648x5472",
+      "5472x3648"
+    ],
+    "EP800": [
+      "5472x3648"
+    ],
+    "ZH20T": [
+      "4056x3040"
+    ]
+  },
+  "notes": [
+    "Inputs were copied from an external drive to the internal SSD before timing, so read time is local-disk read + JPEG decode.",
+    "'total_s' includes the overlay JPG that production also writes; 'total_excl_overlay_s' is the stage list in the paper (read, preprocessing, inference, watershed and filtering, GeoTIFF export).",
+    "get_val_test_transform() includes random Equalize (p=0.5), CLAHE (p=0.5) and Sharpen (p=0.4) at inference, as in production.",
+    "PROJ_DATA was set to the environment's own share/proj so that rasterio resolves EPSG:32636."
+  ]
+}

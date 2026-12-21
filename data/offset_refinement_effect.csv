@@ -1,0 +1,93 @@
+paper_location,statistic,footprint_based_offsets,refined_offsets,changed
+Table 7,2021 orchard mean,0.552,0.552,False
+Table 7,2021 UEF mean (SD),0.495 (0.062),0.495 (0.062),False
+Table 7,2021 53 mean (SD),0.608 (0.062),0.608 (0.062),False
+Table 7,2021 54 mean (SD),0.718 (0.063),0.718 (0.063),False
+Table 7,2021 orchard SD,0.106,0.106,False
+Table 7,2021 between-cultivar SD,0.086,0.086,False
+Table 7,2021 within-cultivar SD,0.062,0.062,False
+Table 7,2021 eta2 (F),"0.659 (1,312.6) (p=4.8e-318)","0.659 (1,312.6) (p=4.8e-318)",False
+Table 7,2022 orchard mean,0.542,0.541,True
+Table 7,2022 UEF mean (SD),0.510 (0.069),0.506 (0.071),True
+Table 7,2022 53 mean (SD),0.598 (0.059),0.604 (0.057),True
+Table 7,2022 54 mean (SD),0.616 (0.051),0.618 (0.051),True
+Table 7,2022 orchard SD,0.079,0.082,True
+Table 7,2022 between-cultivar SD,0.046,0.050,True
+Table 7,2022 within-cultivar SD,0.065,0.066,True
+Table 7,2022 eta2 (F),0.337 (343.7) (p=2.1e-121),0.365 (388.7) (p=4.5e-134),True
+Table 7,2023 orchard mean,0.550,0.549,True
+Table 7,2023 UEF mean (SD),0.548 (0.046),0.547 (0.048),True
+Table 7,2023 53 mean (SD),0.507 (0.042),0.507 (0.042),False
+Table 7,2023 54 mean (SD),0.596 (0.045),0.595 (0.049),True
+Table 7,2023 orchard SD,0.052,0.053,True
+Table 7,2023 between-cultivar SD,0.026,0.025,True
+Table 7,2023 within-cultivar SD,0.045,0.047,True
+Table 7,2023 eta2 (F),0.246 (218.1) (p=1e-82),0.226 (195.9) (p=2.3e-75),True
+Table 7,2024 orchard mean,0.550,0.550,False
+Table 7,2024 UEF mean (SD),0.553 (0.048),0.552 (0.051),True
+Table 7,2024 53 mean (SD),0.550 (0.030),0.550 (0.030),False
+Table 7,2024 54 mean (SD),0.542 (0.041),0.541 (0.038),True
+Table 7,2024 orchard SD,0.045,0.047,True
+Table 7,2024 between-cultivar SD,0.004,0.004,False
+Table 7,2024 within-cultivar SD,0.045,0.046,True
+Table 7,2024 eta2 (F),0.008 (5.7) (p=0.0036),0.008 (5.3) (p=0.005),True
+"Abstract, Highlights, 3.3, 4.2",cultivar share of variance 2021 -> 2024 (%),65.9 -> 0.8,65.9 -> 0.8,False
+3.3,split-plot n complete,1337,1331,True
+3.3,split-plot between (cultivar/season/interaction) F,573.8 (p=1.5e-180),573.7 (p=2.6e-180),True
+3.3,split-plot within (cultivar/season/interaction) F,13.3 (p=1.2e-08),16.2 (p=1.8e-10),True
+3.3,split-plot interaction (cultivar/season/interaction) F,619.1 (p=0),613.4 (p=0),True
+3.3,split-plot interaction eta2,0.248,0.246,True
+3.3,paired t 2021 vs 2022,5.15 (p=3.1e-07),5.86 (p=6e-09),True
+3.3,paired t 2022 vs 2023,-3.23 (p=0.0013),-3.30 (p=0.00099),True
+3.3,paired t 2023 vs 2024,-0.22 (p=0.82),-0.49 (p=0.62),True
+3.3,2024: cultivar means differ by about,0.01,0.01,False
+3.3,"bright tail > 0.65, cultivar 54 2021 (%)",93,93,False
+3.3,"bright tail > 0.65, cultivar 53 2021 (%)",24,24,False
+3.3,"bright tail > 0.65, max over cultivars 2024 (%)",1.7,1.4,True
+3.3,NGRDI between-cultivar share 2021 -> 2024 (%),7.0 -> 35.3,7.0 -> 35.2,True
+"3.3, 4.3",Spearman rho 2021-2022,0.77,0.78,True
+"3.3, 4.3",Spearman rho 2022-2023,0.16,0.15,True
+"3.3, 4.3",Spearman rho 2023-2024,0.15,0.16,True
+"Table 8, 3.4",Moran raw 2021,0.118 (p=0.001),0.118 (p=0.001),False
+"Table 8, 3.4",Moran residual 2021,0.33 (p=0.001),0.33 (p=0.001),False
+"Table 8, 3.4",Moran raw 2022,0.164 (p=0.001),0.144 (p=0.001),True
+"Table 8, 3.4",Moran residual 2022,0.28 (p=0.001),0.27 (p=0.001),True
+"Table 8, 3.4",Moran raw 2023,0.371 (p=0.001),0.348 (p=0.001),True
+"Table 8, 3.4",Moran residual 2023,0.35 (p=0.001),0.34 (p=0.001),True
+"Table 8, 3.4",Moran raw 2024,0.208 (p=0.001),0.195 (p=0.001),True
+"Table 8, 3.4",Moran residual 2024,0.21 (p=0.001),0.19 (p=0.001),True
+"Abstract, Highlights, 3.4, 4.3",residual Moran range,0.21-0.35,0.19-0.34,True
+"3.5, Fig. S5",2021 survey: leaf stage vs EBI r (all-zones root),-0.80 (p=0),-0.80 (p=0),False
+"3.5, 4.2",growers' survey: cultivar-mean EBI vs open-flower r (n = 7),0.10 (p=0.82),0.10 (p=0.83),False
+3.5,"cultivar-mean EBI vs CP r, 54 (n = 4)",0.18,0.19,True
+3.5,"cultivar-mean EBI vs CP r, UEF (n = 4)",-0.38,-0.43,True
+3.5,"cultivar-mean EBI vs CP r, 53 (n = 4)",0.18,0.22,True
+3.5,orchard means range across seasons,0.010,0.011,True
+Table S7,r orchard-mean EBI vs CP 1 Nov to acquisition,-0.81,-0.84,True
+Table S7,r orchard-mean EBI vs Late chill Jan-Feb,-0.75,-0.79,True
+Table S7,r orchard-mean EBI vs Chill Hours,-0.63,-0.66,True
+Table S7,r orchard-mean EBI vs GDD Feb,0.36,0.44,True
+Table S7,r orchard-mean EBI vs GDD Jan-Feb,0.88,0.92,True
+Table S7,r orchard-mean EBI vs DTR Feb,0.47,0.49,True
+Table S7,r orchard-mean EBI vs Heat exposure Feb,0.44,0.40,True
+Table S7,r orchard-mean EBI vs Feb rainfall,0.64,0.59,True
+Table S7,r orchard-mean EBI vs Max dry period Feb,0.52,0.52,False
+Table S7,r orchard-mean EBI vs High-wind hours Feb,0.38,0.29,True
+Table S7,r orchard-mean EBI vs CP 15 Oct to 28 Feb (rounded station values),-0.91,-0.93,True
+Table S7,r orchard-mean EBI vs Utah Chill Units (rounded station values),-0.85,-0.89,True
+Table S5,2021 within-season (raw pixels) mean / eta2 / resid Moran,0.528 / 0.653 / 0.337,0.528 / 0.653 / 0.337,False
+Table S5,2021 within-season (matched pixels) mean / eta2 / resid Moran,0.521 / 0.659 / 0.330,0.521 / 0.659 / 0.330,False
+Table S5,2021 2024-referenced mean / eta2 / resid Moran,0.552 / 0.659 / 0.331,0.552 / 0.659 / 0.331,False
+Table S5,2022 within-season (raw pixels) mean / eta2 / resid Moran,0.463 / 0.322 / 0.321,0.461 / 0.352 / 0.306,True
+Table S5,2022 within-season (matched pixels) mean / eta2 / resid Moran,0.381 / 0.340 / 0.278,0.379 / 0.369 / 0.265,True
+Table S5,2022 2024-referenced mean / eta2 / resid Moran,0.542 / 0.337 / 0.279,0.541 / 0.365 / 0.265,True
+Table S5,2023 within-season (raw pixels) mean / eta2 / resid Moran,0.548 / 0.256 / 0.352,0.547 / 0.235 / 0.333,True
+Table S5,2023 within-season (matched pixels) mean / eta2 / resid Moran,0.556 / 0.246 / 0.355,0.554 / 0.226 / 0.335,True
+Table S5,2023 2024-referenced mean / eta2 / resid Moran,0.550 / 0.246 / 0.355,0.549 / 0.226 / 0.335,True
+Table S5,2024 within-season (raw pixels) mean / eta2 / resid Moran,0.550 / 0.008 / 0.206,0.550 / 0.008 / 0.193,True
+Table S5,2024 within-season (matched pixels) mean / eta2 / resid Moran,0.550 / 0.008 / 0.206,0.550 / 0.008 / 0.193,True
+Table S5,2024 2024-referenced mean / eta2 / resid Moran,0.550 / 0.008 / 0.206,0.550 / 0.008 / 0.193,True
+Table S6,2021 k / bR / bG / bB / bR-bB / median R-B,1.302 / -12.4 / -12.5 / -12.6 / 0.2 / 14,1.302 / -12.4 / -12.5 / -12.6 / 0.2 / 14,False
+Table S6,2022 k / bR / bG / bB / bR-bB / median R-B,2.017 / 0.8 / 10.7 / 10.3 / -9.5 / 15,2.017 / 0.8 / 10.7 / 10.3 / -9.5 / 15,False
+Table S6,2023 k / bR / bG / bB / bR-bB / median R-B,1.052 / -1.4 / -2.1 / -11.9 / 10.4 / 10,1.052 / -1.4 / -2.1 / -11.9 / 10.4 / 10,False
+Table S6,2024 k / bR / bG / bB / bR-bB / median R-B,1.000 / 0.0 / 0.0 / 0.0 / 0.0 / 21,1.000 / 0.0 / 0.0 / 0.0 / 0.0 / 21,False

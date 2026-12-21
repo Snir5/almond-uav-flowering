@@ -1,0 +1,43 @@
+{
+ "description": "ZONES_OFFSET_M: translation (dx, dy) in metres, EPSG:32636, from the native frame of the 2021 tree-zone raster to each season's mosaic. 'legacy' = footprint-based approximation, 'refined' = refined by canopy cross-correlation (used in the paper). Tree-table X/Y = native centroid + (64.65, 42.10).",
+ "legacy": {
+  "2021": [
+   0.0,
+   0.0
+  ],
+  "2022": [
+   65.2,
+   42.65
+  ],
+  "2023": [
+   66.15,
+   43.05
+  ],
+  "2024": [
+   65.45,
+   42.7
+  ]
+ },
+ "refined": {
+  "2021": [
+   0.0,
+   0.0
+  ],
+  "2022": [
+   64.657,
+   42.386
+  ],
+  "2023": [
+   64.805,
+   43.001
+  ],
+  "2024": [
+   64.651,
+   42.105
+  ]
+ },
+ "native_to_true_frame_2021": [
+  64.65,
+  42.1
+ ]
+}
